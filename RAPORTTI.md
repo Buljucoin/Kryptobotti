@@ -1,19 +1,19 @@
 # Kryptobotin tilanne
 
-Päivitetty 05.12.2026 07:41 UTC · paperikauppa alkoi 2026-10-30 · sääntö EMA 10/30 + 150 pv trendiraja · kulu 0.4 % per kauppa
+Päivitetty 06.12.2026 07:27 UTC · paperikauppa alkoi 2026-10-30 · sääntö EMA 10/30 + 150 pv trendiraja · kulu 0.4 % per kauppa
 
 | Kohde | Hinta € | Ostoehto | Positio | Arvo € | Tuotto | Osta & pidä |
 |---|---|---|---|---|---|---|
-| BTC | 42 064,40 | ❌ lyhyt trendi laskussa | käteinen | 5 000,00 | +0,0 % | −39,6 % |
-| ETH | 1 306,42 | ❌ lyhyt trendi laskussa | käteinen | 5 000,00 | +0,0 % | −35,0 % |
+| BTC | 39 888,00 | ❌ lyhyt trendi laskussa | käteinen | 5 000,00 | +0,0 % | −42,7 % |
+| ETH | 1 231,04 | ❌ lyhyt trendi laskussa | käteinen | 5 000,00 | +0,0 % | −38,8 % |
 | **Yhteensä** | | | | **10 000,00** | **+0,0 %** | |
 
 ## Signaalien arvot
 
 | Kohde | EMA nopea | EMA hidas | Trendiraja |
 |---|---|---|---|
-| BTC | 51 830,60 | 57 551,64 | 64 056,24 |
-| ETH | 1 489,26 | 1 644,86 | 1 923,41 |
+| BTC | 49 659,22 | 56 412,05 | 63 958,67 |
+| ETH | 1 442,31 | 1 618,16 | 1 921,44 |
 
 ## Viimeisimmät kaupat
 
